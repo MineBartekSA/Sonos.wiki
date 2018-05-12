@@ -11,6 +11,7 @@ Items:
 * Sono aka Unworked Sono - All notes
 * Sono Prima - Also all notes
 * Guide Book
+* Sono Ring - All notes
 
 Blocks:
 * Sono ore
