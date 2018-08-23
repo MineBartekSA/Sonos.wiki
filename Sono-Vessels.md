@@ -1,0 +1,5 @@
+A vessel is a very crude magical object. It is constructed by - to oversimplify - smashing a gem, a sono, and some noble metal together. Until you get a resonator, that's the best you can do. 
+
+The magical energy which lies dormant in the sono gets transferred to an emerald, which is then able to store that magical energy thanks to the golden trimming. The energy is much clearer than that of an unworked sono, which lets you actually unleash it to take effect on the holder, but much of the energy is lost during the ungracious crafting process - that's why the effects are barely visible and last only a moment. 
+
+You may be able to stabilize the effects using more gold to form a wearable ring, but not much else can be done with these vessels. They may come in handy in some more complicated constructs though.
